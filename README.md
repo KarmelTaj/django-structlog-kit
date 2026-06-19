@@ -125,7 +125,7 @@ Every key is optional; defaults reproduce the origin project's behavior.
 > split into `JSON_OUTPUT`, `SLIM_EXCEPTIONS`, `COMPOSE_MESSAGE`, but the latter two default
 > to track `JSON_OUTPUT`, so out-of-the-box behavior is identical.
 
-> **Console color in dev.** This package uses `ConsoleRenderer(colors=True)` for dev output.
+> **Console color in dev.** This package uses `ConsoleRenderer(colors=False)` for dev output.
 
 ## Surface `request_id` from your *own* DRF exception handler
 

@@ -71,7 +71,7 @@ def build_logging_config() -> dict:
     renderer = (
         structlog.processors.JSONRenderer()
         if opts["json_output"]
-        else structlog.dev.ConsoleRenderer(colors=True)
+        else structlog.dev.ConsoleRenderer(colors=False)
     )
 
     # Same chain as structlog.configure(), minus the wrap_for_formatter terminator —
