@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "django-structlog-kit"            # rename to your org convention
-version = "0.1.3"
+version = "0.1.4"
 description = "Drop-in structured (structlog) logging for Django with request-scoped context and an optional DRF exception handler."
 readme = "README.md"
 requires-python = ">=3.10"
