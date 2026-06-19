@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "django-structlog-kit"            # rename to your org convention
+version = "0.1.0"
+description = "Drop-in structured (structlog) logging for Django with request-scoped context and an optional DRF exception handler."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [{ name = "Your Org" }]
+dependencies = [
+    "Django>=4.2",
+    "structlog>=24.4",
+]
+classifiers = [
+    "Private :: Do Not Upload",          # blocks accidental upload to public PyPI
+    "Framework :: Django",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.0",
+    "Programming Language :: Python :: 3.11",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-django>=4.8",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/structlog_kit"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "tests.settings"
+python_files = ["test_*.py"]
+pythonpath = ["."]
